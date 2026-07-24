@@ -1,4 +1,4 @@
-# Core Fit - Ecosistema de Transformación Digital Fitness
+# CORE FIT - Ecosistema de Transformación Digital Fitness
 
 ## Resumen Ejecutivo
 Somos una firma consultora contratada para liderar la transformación digital de una PYME local del sector fitness que operaba de forma manual. Hemos desarrollado **CORE FIT**, un ecosistema integrado en Python. Nuestro software centraliza las transacciones en caja, audita la inactividad de los usuarios de forma automática para reducir el abandono (Churn) y proyecta el aumento de la rentabilidad a través de un panel visual de decisiones gerenciales.
@@ -35,8 +35,8 @@ El proyecto sigue un diseño de desarrollo modular para mantener bajo acoplamien
 Para ejecutar este ecosistema en un entorno local, asegúrese de tener instalado Python 3.x y las siguientes librerías de análisis de datos:
 
 1. Clonar este repositorio en su máquina local:
-   `git clone <URL_DE_TU_REPOSITORIO>`
-   `cd <NOMBRE_DE_LA_CARPETA>`
+   `git clone https://github.com/RedSand-z/Proyecto_2B.git`
+   `cd Proyecto_2B`
 
 2. Instalar las dependencias necesarias:
    `pip install pandas matplotlib numpy`
