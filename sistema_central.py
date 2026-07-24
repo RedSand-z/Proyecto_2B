@@ -20,9 +20,10 @@ class Cliente:
         self.frecuencia_total = frecuencia_total
         self.segmento_rfm = "No clasificado"
 
-    def mostrar_info(self):
+   def mostrar_info(self):
         print(
-            f"ID: {self.id_cliente} | {self.genero}, {self.edad} años | Contrato: {self.contrato_meses} meses | Segmento: {self.segmento_rfm}")
+            f"ID: {self.id_cliente} | {self.genero}, {self.edad} años | Contrato: {self.contrato_meses} meses | Segmento: {self.segmento_rfm} | Gastos Extra: ${self.cargos_adicionales:.2f}"
+        )
 
 
 class SistemaGimnasio:
